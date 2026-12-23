@@ -3,6 +3,7 @@
 :root {
   --surface-black: #05070a;
   --surface-dark: #0a0f17;
+  --surface-navy: #0c1526;
   --surface-dark-raised: #111824;
   --surface-cream: #f7f3eb;
   --surface-cream-raised: #fefbf6;
@@ -70,6 +71,11 @@
 
 .section-dark {
   background-color: var(--surface-dark);
+  color: var(--ink-light);
+}
+
+.section-navy {
+  background-color: var(--surface-navy);
   color: var(--ink-light);
 }
 
