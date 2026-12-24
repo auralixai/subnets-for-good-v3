@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowDownToLine, ArrowRight, ArrowUpRight, FileText } from "lucide-react";
+import { ArrowRight, ArrowUpRight, FileText } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Reveal from "@/components/Reveal";
 import CopyEmailButton from "@/components/CopyEmailButton";
@@ -734,27 +734,22 @@ export default function Home() {
                   </div>
                 </div>
 
-                {/* Download the one-pager CTA */}
+                {/* Read the concept note CTA */}
                 <div className="mt-10 flex flex-wrap items-center gap-5">
                   <a
-                    id="cta-bittensor-one-pager"
-                    href="/docs/Bittensor_Impact_Lab_One_Pager.pdf"
-                    download="Bittensor_Impact_Lab_One_Pager.pdf"
-                    className="group inline-flex items-center gap-3 px-7 py-3.5 rounded-[3px] bg-[#f1f2f3] text-[#05070a] font-mono text-xs uppercase tracking-[0.12em] font-bold hover:bg-white transition-colors"
-                  >
-                    <ArrowDownToLine className="w-4 h-4 transition-transform duration-200 group-hover:translate-y-0.5" />
-                    Download the one-pager
-                  </a>
-
-                  <a
+                    id="cta-bittensor-concept-note"
                     href="/docs/Bittensor_Impact_Lab_One_Pager.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-[0.1em] text-[#9ca3af] hover:text-[#f1f2f3] transition-colors"
+                    className="group inline-flex items-center gap-3 px-7 py-3.5 rounded-[3px] bg-[#f1f2f3] text-[#05070a] font-mono text-xs uppercase tracking-[0.12em] font-bold hover:bg-white transition-colors"
                   >
-                    Preview PDF
-                    <ArrowUpRight className="w-3.5 h-3.5" />
+                    <FileText className="w-4 h-4" />
+                    Read the concept note
+                    <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </a>
+                  <span className="font-mono text-xs uppercase tracking-[0.1em] text-[#9ca3af]">
+                    PDF · 1 page
+                  </span>
                 </div>
               </Reveal>
             </article>
@@ -1062,10 +1057,11 @@ export default function Home() {
               </a>
               <a
                 href="/docs/Bittensor_Impact_Lab_One_Pager.pdf"
-                download="Bittensor_Impact_Lab_One_Pager.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="hover:text-[#f1f2f3] transition-colors"
               >
-                Bittensor Impact Lab One-Pager (PDF)
+                Bittensor Impact Lab Concept Note (PDF)
               </a>
             </div>
           </div>
