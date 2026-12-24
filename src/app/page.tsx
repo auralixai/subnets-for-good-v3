@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowDownToLine, ArrowRight, ArrowUpRight, FileText } from "lucide-react";
+import { ArrowRight, ArrowUpRight, FileText } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Reveal from "@/components/Reveal";
 import CopyEmailButton from "@/components/CopyEmailButton";
@@ -337,52 +337,119 @@ export default function Home() {
         </section>
 
         {/* ============================================================
-            OUR INITIATIVES INTRO + INITIATIVE 1 (POSSIBILITIES LAB)
-            Warm editorial cream band — high-contrast shift echoing Fusion Affairs
+            04 / PORTFOLIO — OUR INITIATIVES OVERVIEW
+            Dedicated deep obsidian section framing the two clickable initiative cards
         ============================================================ */}
-        <section id="initiatives" className="section-cream section-pad">
+        <section
+          id="initiatives"
+          className="section-black section-pad border-t border-white/10"
+        >
           <div className="container-editorial">
-            {/* Initiatives Intro Header */}
             <Reveal>
-              <div className="pb-14 sm:pb-20 border-b border-[#171310]/14 grid lg:grid-cols-12 gap-8 items-end">
-                <div className="lg:col-span-8">
-                  <p className="eyebrow text-[#171310]/55 mb-4">
-                    04 / Portfolio
-                  </p>
-                  <h2 className="text-display font-light text-[#171310]">
-                    Our initiatives
-                  </h2>
-                  <p className="mt-5 text-lead font-normal text-[#171310]/72 max-w-2xl">
-                    Each initiative takes on one challenge, with its own
-                    partners and its own measures of success.
-                  </p>
-                </div>
+              <div className="max-w-3xl">
+                <p className="eyebrow text-[#9ca3af] mb-4">04 / Portfolio</p>
+                <h2 className="text-display font-light text-[#f1f2f3]">
+                  Our initiatives
+                </h2>
+                <p className="mt-5 text-lead font-light text-[#a8aeb5] max-w-2xl">
+                  Each initiative takes on one challenge, with its own partners
+                  and its own measures of success.
+                </p>
+              </div>
 
-                <div className="lg:col-span-4 lg:flex lg:justify-end">
-                  <div className="flex flex-wrap gap-3">
-                    <a
-                      href="#possibilities-lab"
-                      className="font-mono text-[11px] uppercase tracking-[0.1em] px-3 py-1.5 rounded-[3px] border border-[#171310]/20 text-[#171310] hover:bg-[#171310] hover:text-[#f7f3eb] transition-colors"
-                    >
-                      01 · Possibilities Lab
-                    </a>
-                    <a
-                      href="#bittensor-impact-lab"
-                      className="font-mono text-[11px] uppercase tracking-[0.1em] px-3 py-1.5 rounded-[3px] border border-[#171310]/20 text-[#171310] hover:bg-[#171310] hover:text-[#f7f3eb] transition-colors"
-                    >
-                      02 · Bittensor Impact Lab
-                    </a>
+              <div className="mt-12 sm:mt-14 grid md:grid-cols-2 gap-6 lg:gap-8">
+                {/* Card 1: Possibilities Lab for the Americas */}
+                <a
+                  id="card-possibilities-lab"
+                  href="#possibilities-lab"
+                  className="group relative flex flex-col justify-between bg-[#0e1520] border border-white/12 rounded-sm overflow-hidden transition-all duration-200 hover:-translate-y-1 hover:bg-[#131d2c] hover:border-[#D99B26]/50 hover:shadow-[0_18px_40px_rgba(0,0,0,0.45)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D99B26]"
+                >
+                  <div
+                    className="h-[3px] w-full bg-[#D99B26]"
+                    aria-hidden="true"
+                  />
+                  <div className="p-8 sm:p-10 flex-1 flex flex-col justify-between">
+                    <div>
+                      <span className="font-mono text-4xl sm:text-5xl font-light tracking-tighter text-[#D99B26]">
+                        01
+                      </span>
+                      <p className="mt-5 eyebrow font-bold text-[#E5B043]">
+                        Possibilities Lab for the Americas
+                      </p>
+                      <h3 className="mt-3 text-2xl sm:text-[1.65rem] font-light tracking-tight text-[#f1f2f3] leading-[1.2]">
+                        A soft landing for social innovations ready to cross
+                        borders.
+                      </h3>
+                      <p className="mt-4 text-base font-light leading-relaxed text-[#9ca3af]">
+                        Proven solutions from anywhere, piloted in Latin America
+                        and the Caribbean.
+                      </p>
+                    </div>
+
+                    <div className="mt-8 pt-6 border-t border-white/10">
+                      <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.12em] font-bold text-[#f1f2f3] group-hover:text-[#E5B043] transition-colors">
+                        Explore
+                        <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1.5" />
+                      </span>
+                    </div>
                   </div>
-                </div>
+                </a>
+
+                {/* Card 2: Bittensor Impact Lab */}
+                <a
+                  id="card-bittensor-impact-lab"
+                  href="#bittensor-impact-lab"
+                  className="group relative flex flex-col justify-between bg-[#0e1520] border border-white/12 rounded-sm overflow-hidden transition-all duration-200 hover:-translate-y-1 hover:bg-[#131d2c] hover:border-[#22C55E]/50 hover:shadow-[0_18px_40px_rgba(0,0,0,0.45)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#22C55E]"
+                >
+                  <div
+                    className="h-[3px] w-full bg-[#22C55E]"
+                    aria-hidden="true"
+                  />
+                  <div className="p-8 sm:p-10 flex-1 flex flex-col justify-between">
+                    <div>
+                      <span className="font-mono text-4xl sm:text-5xl font-light tracking-tighter text-[#22C55E]">
+                        02
+                      </span>
+                      <p className="mt-5 eyebrow font-bold text-[#22C55E]">
+                        Bittensor Impact Lab
+                      </p>
+                      <h3 className="mt-3 text-2xl sm:text-[1.65rem] font-light tracking-tight text-[#f1f2f3] leading-[1.2]">
+                        Bittensor founders know product-market fit. We help them
+                        find mission fit.
+                      </h3>
+                      <p className="mt-4 text-base font-light leading-relaxed text-[#9ca3af]">
+                        Decentralized AI, translated into tools the impact world
+                        can use.
+                      </p>
+                    </div>
+
+                    <div className="mt-8 pt-6 border-t border-white/10">
+                      <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.12em] font-bold text-[#f1f2f3] group-hover:text-[#22C55E] transition-colors">
+                        Explore
+                        <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1.5" />
+                      </span>
+                    </div>
+                  </div>
+                </a>
               </div>
             </Reveal>
+          </div>
+        </section>
 
-            {/* Initiative 1: Possibilities Lab for the Americas */}
-            <article id="possibilities-lab" className="pt-16 sm:pt-24">
+        {/* ============================================================
+            INITIATIVE 1: POSSIBILITIES LAB FOR THE AMERICAS
+            Warm editorial cream paper band with warm amber accents
+        ============================================================ */}
+        <section
+          id="possibilities-lab"
+          className="section-cream section-pad border-t-[3px] border-[#D99B26]"
+        >
+          <div className="container-editorial">
+            <article>
               <Reveal>
                 <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
                   <div className="lg:col-span-5">
-                    <p className="eyebrow text-[#9d1e74] font-bold mb-4">
+                    <p className="eyebrow text-[#B37A12] font-bold mb-4">
                       Initiative 01 · Possibilities Lab for the Americas
                     </p>
                     <h3 className="text-section font-normal text-[#171310] leading-[1.08]">
@@ -414,7 +481,7 @@ export default function Home() {
                       className="py-7 sm:py-8 lg:px-6 first:lg:pl-0 last:lg:pr-0 flex flex-col justify-between gap-4"
                     >
                       <div>
-                        <span className="font-mono text-xs tracking-[0.14em] text-[#9d1e74] font-bold">
+                        <span className="font-mono text-xs tracking-[0.14em] text-[#B37A12] font-bold">
                           {item.step}
                         </span>
                         <h4 className="mt-3 text-lg font-medium tracking-tight text-[#171310]">
@@ -443,7 +510,7 @@ export default function Home() {
                           className="flex items-start gap-3.5 text-base leading-relaxed text-[#171310]/78"
                         >
                           <span
-                            className="mt-2.5 h-1.5 w-1.5 rounded-full bg-[#9d1e74] shrink-0"
+                            className="mt-2.5 h-1.5 w-1.5 rounded-full bg-[#D99B26] shrink-0"
                             aria-hidden="true"
                           />
                           <span>
@@ -527,11 +594,11 @@ export default function Home() {
 
         {/* ============================================================
             INITIATIVE 2: BITTENSOR IMPACT LAB
-            Return to deep architectural obsidian navy
+            Deep midnight slate-navy band with brand green accents
         ============================================================ */}
         <section
           id="bittensor-impact-lab"
-          className="section-dark section-pad border-t border-white/10"
+          className="section-navy section-pad border-t-[3px] border-[#22C55E]"
         >
           <div className="container-editorial">
             <article>
@@ -612,27 +679,77 @@ export default function Home() {
                   ))}
                 </div>
 
-                {/* Download the one-pager CTA */}
+                {/* Field Example Callout */}
+                <div className="mt-14 sm:mt-16 bg-[#13223b] border border-white/12 rounded-sm p-7 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
+                  <div className="lg:col-span-5">
+                    <CorridorGraphic
+                      theme="dark"
+                      topLabel="BITTENSOR → SOCIAL IMPACT"
+                      leftLabel="YANEZ"
+                      leftSublabel="SUBNET 54"
+                      leftColor="#C02990"
+                      rightLabel="QACC AFRICA"
+                      rightSublabel="IMPACT PARTNER"
+                      rightColor="#22C55E"
+                      chevronColor="#22C55E"
+                    />
+                  </div>
+                  <div className="lg:col-span-7">
+                    <p className="eyebrow text-[#9ca3af] mb-3">In Practice</p>
+                    <p className="text-base sm:text-lg font-light leading-relaxed text-[#d1d5db]">
+                      <strong className="font-medium text-[#f1f2f3]">
+                        Example:
+                      </strong>{" "}
+                      helping{" "}
+                      <a
+                        href="https://yanez.ai"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[#f1f2f3] underline underline-offset-4 decoration-[#22c55e]/60 hover:decoration-[#22c55e] transition-colors"
+                      >
+                        Yanez
+                      </a>
+                      , a privacy-first{" "}
+                      <a
+                        href="https://bittensor.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[#f1f2f3] underline underline-offset-4 decoration-[#22c55e]/60 hover:decoration-[#22c55e] transition-colors"
+                      >
+                        Bittensor
+                      </a>{" "}
+                      subnet, pilot proof of humanity with the{" "}
+                      <a
+                        href="https://qacc.app"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[#f1f2f3] underline underline-offset-4 decoration-[#22c55e]/60 hover:decoration-[#22c55e] transition-colors"
+                      >
+                        Queer &amp; Allied Chamber of Commerce Africa
+                      </a>
+                      , where a member list can become a risk list. If it keeps
+                      members safe and fake accounts out, we help scale it
+                      across Africa&apos;s LGBTQ+ networks.
+                    </p>
+                  </div>
+                </div>
+
+                {/* Read the concept note CTA */}
                 <div className="mt-10 flex flex-wrap items-center gap-5">
                   <a
-                    id="cta-bittensor-one-pager"
-                    href="/docs/Bittensor_Impact_Lab_One_Pager.pdf"
-                    download="Bittensor_Impact_Lab_One_Pager.pdf"
-                    className="group inline-flex items-center gap-3 px-7 py-3.5 rounded-[3px] bg-[#f1f2f3] text-[#05070a] font-mono text-xs uppercase tracking-[0.12em] font-bold hover:bg-white transition-colors"
-                  >
-                    <ArrowDownToLine className="w-4 h-4 transition-transform duration-200 group-hover:translate-y-0.5" />
-                    Download the one-pager
-                  </a>
-
-                  <a
+                    id="cta-bittensor-concept-note"
                     href="/docs/Bittensor_Impact_Lab_One_Pager.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-[0.1em] text-[#9ca3af] hover:text-[#f1f2f3] transition-colors"
+                    className="group inline-flex items-center gap-3 px-7 py-3.5 rounded-[3px] bg-[#f1f2f3] text-[#05070a] font-mono text-xs uppercase tracking-[0.12em] font-bold hover:bg-white transition-colors"
                   >
-                    Preview PDF
-                    <ArrowUpRight className="w-3.5 h-3.5" />
+                    <FileText className="w-4 h-4" />
+                    Read the concept note
+                    <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </a>
+                  <span className="font-mono text-xs uppercase tracking-[0.1em] text-[#9ca3af]">
+                    PDF · 1 page
+                  </span>
                 </div>
               </Reveal>
             </article>
@@ -874,7 +991,7 @@ export default function Home() {
             </div>
 
             <div className="lg:flex lg:justify-end">
-              <div className="grid grid-cols-2 gap-x-14 gap-y-3.5 text-lg sm:text-xl font-light text-[#9ca3af]">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-3.5 text-lg sm:text-xl font-light text-[#9ca3af]">
                 <a
                   href="#belief"
                   className="hover:text-[#f1f2f3] transition-colors"
@@ -885,7 +1002,7 @@ export default function Home() {
                   href="#possibilities-lab"
                   className="hover:text-[#f1f2f3] transition-colors"
                 >
-                  Possibilities Lab
+                  Possibilities Lab for the Americas
                 </a>
                 <a
                   href="#why-subnets"
@@ -936,14 +1053,15 @@ export default function Home() {
                 rel="noopener noreferrer"
                 className="hover:text-[#f1f2f3] transition-colors"
               >
-                Possibilities Lab Concept Note (PDF)
+                Possibilities Lab for the Americas Concept Note (PDF)
               </a>
               <a
                 href="/docs/Bittensor_Impact_Lab_One_Pager.pdf"
-                download="Bittensor_Impact_Lab_One_Pager.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="hover:text-[#f1f2f3] transition-colors"
               >
-                Bittensor Impact Lab One-Pager (PDF)
+                Bittensor Impact Lab Concept Note (PDF)
               </a>
             </div>
           </div>
